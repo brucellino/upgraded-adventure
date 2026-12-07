@@ -2,7 +2,7 @@
 auto_install = true
 [tools]
 ruby = "3.4"
-prek = "0.6.0"
+prek = "0.6.1"
 
 [tasks."bundle:install"]
 description = "Install gem dependencies"
